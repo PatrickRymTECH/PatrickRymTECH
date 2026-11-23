@@ -1,21 +1,60 @@
-# 💫 About Me:
-Hi, my name is Patrick, <br>Computer science student<br>Mainly code in,<br>-Python<br>-HTML  and CSS<br>-Learning Java
+# Hi, I'm Patrick 👋
 
-
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:PGR463@protonmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=PatrickRymTECH&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=PatrickRymTECH&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickRymTECH&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Computer Systems student at the University of Limerick. I write **Java**, **C** and **Python**
+[![Email](https://img.shields.io/badge/Email-PGR463%40protonmail.com-D14836?style=flat&logo=protonmail&logoColor=white)](mailto:PGR463@protonmail.com)
+<!-- Add your LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Patrick%20Rymarczyk-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL) -->
 
 ---
-[![](https://visitcount.itsvg.in/api?id=PatrickRymTECH&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🚀 Projects
+
+### ☕ UL Student Records System (Java)
+A student records application built as a team project, designed around core OOP principles: encapsulation, inheritance, polymorphism and clear class responsibilities.
+
+`Java` `OOP` `Git`
+
+### 📊 [StatoGraph](https://github.com/PatrickRymTECH/StatoGraph) (Python)
+Turns CSV files into graphs and visualisations so you can explore data quickly without writing plotting code.
+
+`Python` `CSV` `Data visualisation`
+
+### 🐚 [Mini-Shell](https://github.com/PatrickRymTECH/mini-shell) (C)
+A Unix shell built on `fork`/`exec`, pipes, I/O redirection, background jobs and `sigaction()` signal handling.
+
+`C` `POSIX` `Processes` `Signals`
+
+### 🧵 [Parallel Matrix Multiplication](https://github.com/PatrickRymTECH/parallel-matrix-multiplication) (C)
+Serial vs. pthread matrix multiplication with result verification, up to 6.8× speedup on 8 threads, and a false-sharing and Amdahl's law analysis.
+
+`C` `pthreads` `Performance`
+
+### 🔒 [Readers-Writers Synchronisation](https://github.com/PatrickRymTECH/readers-writers-sync) (C)
+Four readers-writers implementations, from a demonstrable data race to a fair FIFO monitor, built with semaphores and condition variables.
+
+`C` `Semaphores` `Concurrency`
+
+### 🗄️ Database Work (SQL)
+Relational schema design, normalisation and queries.
+
+`SQL` `Relational design`
+
+## 🌱 Currently
+
+- Chillen
+- Java
+- Improving **StatoGraph**
+
+---
+
+<sub>Always happy to talk code or collaborate. Get in touch.</sub>
