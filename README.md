@@ -19,17 +19,22 @@ Computer Systems student at the University of Limerick. I write **Java**, **C** 
 
 ## 🚀 Projects
 
-### ☕ UL Student Records System (Java)
-A student records application built as a team project, designed around core OOP principles: encapsulation, inheritance, polymorphism and clear class responsibilities.
+### ☕ [UL Student Records System](https://github.com/PatrickRymTECH/CS4013-Group-Project) (Java)
+A command-line student records system built as a four-person team project. It calculates QCA, produces transcripts and flags students below the minimum performance standard, with CSV-backed storage, role-based access and unit tests.
 
-`Java` `OOP` `Git`
+`Java` `OOP` `Unit testing` `CSV` `Team project`
+
+### 📄 [PDF Tools](https://github.com/PatrickRymTECH/PDF-TOOL) (Python)
+A desktop app for PDF and Word documents: drag and drop files, preview them, and convert PDF → Word or Word → PDF in one click.
+
+`Python` `Desktop GUI` `Document conversion`
 
 ### 📊 [StatoGraph](https://github.com/PatrickRymTECH/StatoGraph) (Python)
 Turns CSV files into graphs and visualisations so you can explore data quickly without writing plotting code.
 
 `Python` `CSV` `Data visualisation`
 
-### 🐚 [Mini-Shell](https://github.com/PatrickRymTECH/mini-shell) (C)
+### 🐚 [Mini-Shell](https://github.com/PatrickRymTECH/Mini-shell) (C)
 A Unix shell built on `fork`/`exec`, pipes, I/O redirection, background jobs and `sigaction()` signal handling.
 
 `C` `POSIX` `Processes` `Signals`
@@ -51,10 +56,7 @@ Relational schema design, normalisation and queries.
 
 ## 🌱 Currently
 
-- Chillen
-- Java
-- Improving **StatoGraph**
-
+- Building **PDF Tools** and improving **StatoGraph**
 ---
 
 <sub>Always happy to talk code or collaborate. Get in touch.</sub>
