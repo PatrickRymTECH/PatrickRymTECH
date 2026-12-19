@@ -57,6 +57,7 @@ Relational schema design, normalisation and queries.
 ## 🌱 Currently
 
 - Building **PDF Tools** and improving **StatoGraph**
+
 ---
 
 <sub>Always happy to talk code or collaborate. Get in touch.</sub>
